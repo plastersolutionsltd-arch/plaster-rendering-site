@@ -86,6 +86,74 @@ google-analytics. A loose `/formspree\.io/` regex also matches GA's collect URL,
 localhost visits in GA4. Never send a real submission without telling Chris: it emails him (and, unintercepted,
 adds a job to his live PlasterFlow account).
 
+## 16 Dec 2026 — the .com "Not found (404)" email: old Wix URLs; 12 redirects added
+
+Google Search Console emailed on 14 Dec: "New reason preventing your pages from being indexed — Not found (404)" for
+**plasterandrenderingsolutions.com** (the old domain, change of address filed 18 Jul), NOT the .co.uk. The email does
+not list URLs. The .com 308s every path to the same path on the .co.uk (catch-all `/:path*`), so any old .com URL
+without its own rule lands on a .co.uk 404.
+- **Old URL list from the Wayback Machine** (CDX, 75 captures). Tested every path live. 7 real old pages were 404ing:
+  `/quote` + `/blank-page` (both were the old "Get a quote" page) → `/get-quote`; `/services-3` ("Machine vs hand
+  applying") → `/how-we-apply`; `/services/silicone` + `/services/siliconerenders` (silicone pages, live into Jan–Feb
+  2026) → `/silicone-render-sheffield`; `/blog` ("All Posts", same as the existing `/post/*` rule) → `/`. Each with and
+  without a trailing slash = **12 host rules in `vercel.json`, before the `/:path*` catch-all** (first match wins).
+- **Left 404 on purpose:** `/feed/` (a 114-byte empty capture) and ~50 Wix image-CDN scraps (`/h_140`, `/q_80`,
+  `/quality_auto/…~mv2.jpeg`, `/enc_auto/…`, `/usm_…`, `/media/emptystate…svg`). They were never pages; 404 is correct
+  and costs nothing.
+- **The .co.uk is clean** (crawled 16 Dec): 68/68 sitemap URLs 200, all self-canonical, no noindex, 267 internal link
+  targets, 0 broken (filenames with spaces need `%20` in a checker or they false-flag).
+- ⚠ Not verified: which URLs GSC actually lists. Only the .com property's Pages → "Not found (404)" export shows that.
+  If it lists anything not covered above, map it the same way (look it up on the Wayback Machine first, don't guess).
+- These are .com-only host rules: no .co.uk page, copy or canonical changes, so they don't touch the core-update freeze.
+
+Also read 16 Dec: GSC Oct/Nov monthly emails + GBP November report → `seo-ranking-tracker.md` (GSC Monthly Snapshot,
+"📊 November 2026 — GBP performance"). The **December 2026 core update had NOT started** by 15 Dec (secondary trackers;
+check Google's Search Status Dashboard). A **spam update ran 8–9 Dec**, overlapping the GBP services test read window.
+⏰ The GBP services-removal test read (due 9–12 Dec) has NOT been done — needs Chris's GSC export (gbp filter, last 28
+days, Chart.csv).
+
+## 2 Dec 2026 — monthly checks: core update read, GBP services test, indexing, GA4
+
+Full numbers in `seo-ranking-tracker.md` ("📉 2 Dec 2026 — THE CORE UPDATE READ" + the GBP change log row).
+
+**Core update read** (November 2026 core update, 10 Nov → completed 24 Nov per Google's dashboard). Exports in
+~/Downloads `…Performance-on-Search-2026-12-02.zip` (whole site 25 Nov–1 Dec), `(1)` (Page contains
+`utm_campaign=gbp`, same week), `(2)` (gbp filter, 3 months, daily Chart.csv); baseline `…2026-11-21 (2).zip`
+(31 Oct–9 Nov). ⚠ The GBP filter is `utm_campaign=gbp`, NOT `utm_source=gbp` (the link is
+`/?utm_source=google&utm_medium=organic&utm_campaign=gbp`). GSC compare files kept a stray 31 May–30 Aug 2nd range —
+ignore those columns; a single-range export is needed to get Chart.csv.
+- **Organic: the general service pages fell, the specific pages rose.** /rendering-sheffield 23 → 55, silicone 25 → 54,
+  monocouche 24 → 51, EWI 30 → 50, plastering 13 → 24.5, homepage 17.5 → 33.5; same-query +23 places worse; clicks
+  3.7 → 2.4/day (part of the baseline is SEJ's reported 31 Oct–2 Nov bot-click spike — positions unaffected).
+  Rose: **Norton 43 → 11**, Rotherham, lath and plaster, silicone-vs-monocouche.
+- **The Maps listing lost RENDER searches from 22 Nov, not during the update.** Daily listing impressions 88–166
+  (pos ~3) right through 10–21 Nov; 63 on 22 Nov, 26–57 since (pos ~5). Plastering pack held (plasterer sheffield
+  2.8). 22 Nov = the day 9 predefined services went on under Dry Wall Contractor (+ chat link). Not a Sunday effect.
+- **TEST STARTED 2 Dec ~21:55:** all 9 Dry Wall Contractor services removed (Ceiling repair, Drywall finishing,
+  Drywall installation, Drywall repair, Insulation services, Plastering, Plaster repair, Stucco installation, Textured
+  ceiling removal). Category kept (empty). Nothing else touched. ⏰ **Read 9–12 Dec**: gbp filter, last 28 days,
+  Chart.csv + render queries; is TrueFinish still in the pack? Back in 3–5 days = services were the cause.
+  Next test after that (not before): services under **Stucco contractor**, which has none.
+- **Google pre-announced a December 2026 core update** (24 Nov, no date, "not imminent"). ⛔ No site copy or GBP edits
+  while it rolls out; re-run the comparison ~1 week after it completes (likely January).
+- **Deep research** (agencies' response to the update + GBP services): `/Users/gloves/reports/Core update and GBP
+  services drop.md`, notes in `/Users/gloves/research_notes/Core update and GBP services drop/`. Main points: no
+  recovery case study exists for trades sites; don't delete/merge/redirect pages, don't touch pages that rose, don't add
+  suburb pages; check who now holds page 1 (UK directories own trade + Sheffield results); improve city pages one at a
+  time with first-hand jobs/photos/prices AFTER December. ⚠ The report wrongly treats TrueFinish as new on 22 Nov — it
+  has been there since Sep (first review 20 Sep), while P&R held pos 3 until 21 Nov. Ignore its "Rendering specialist"
+  category idea unless it shows in the picker (the 2 Nov audit found nothing to add).
+- **Indexing:** all 6 suburb pages rewritten 4 Nov (loxley, ecclesfield, southey, mosborough, crystal-peaks,
+  woodseats) and /render-cleaning-sheffield are indexed (left "Crawled – not indexed", impressions 25 Nov–1 Dec).
+  NEW on that list: **/lodge-moor-sheffield** (dropped ~14 Nov; 19 impr + 1 click in 3 months before) — Chris to
+  Request indexing only, no copy edit until after December. /privacy on the list = fine.
+- **GA4 November:** mobile_bar_whatsapp 8 (7 users), mobile_bar_call 5 (4 users); 429 users; form_start 19,
+  form_submit 7, generate_lead 6. PlasterFlow shows 5 website enquiries created in November — asked Chris whether he
+  got 7 Formspree emails.
+- ⬜ Still open from the monthly list: ~~GBP Performance for November~~ ✅ 16 Dec; ~~the GSC monthly email figures for
+  Oct + Nov~~ ✅ 16 Dec; Local Falcon grid re-run (after December);
+  report TrueFinish (form); 9 free citations; chase Bing case 7109243851.
+
 ## 24 Nov 2026 — Craig Shepherd review published, count 120
 
 Craig Shepherd, 5 stars, 24 Nov ("46 minutes ago" at 19:11 on the panel): hall, stairs and landing plastered. Verbatim from the
@@ -156,9 +224,10 @@ Chris replied to the review on GBP himself.
   YouTube, don't guess. The "1:07" on the Sandygate cover is unverified too. Use the same thumbnail URL as the cover/poster.
   Every description must match what the clip shows: base coat ≠ SR365 topcoat (see the 19 Sep SR365 note).
 - [ ] **Ask Chris for the original SR365 clip** to upload to @PandRSheffield. On the supplier's channel it counts for them in Google/YouTube.
-- [ ] ⏰ **After 18 Nov:** trim the repeated homepage copy (see "5 Nov 2026" below). ⛔ **HOLD until the November 2026
-  core update read (~2 Dec)** — see the 21 Nov entry in `seo-ranking-tracker.md`.
-- [ ] **Rewrite Norton's 18 sentences shared with Greenhill** (61% alike, every other pair ≤42%) — after the update read.
+- [ ] ⏰ **After 18 Nov:** trim the repeated homepage copy (see "5 Nov 2026" below). ⛔ **HOLD until the December 2026
+  core update has finished + been read** (the November read was done 2 Dec — see the 2 Dec entry above).
+- [ ] ~~Rewrite Norton's 18 sentences shared with Greenhill~~ — ⛔ **CANCELLED 2 Dec unless Chris decides again:** Norton
+  rose 43 → 11 in the core update and is now the best area page. Don't touch pages that rose.
 
 ## Routine checks
 

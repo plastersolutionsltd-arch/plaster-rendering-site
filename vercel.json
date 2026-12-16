@@ -326,6 +326,138 @@
       "permanent": true
     },
     {
+      "source": "/quote",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?plasterandrenderingsolutions\\.com"
+        }
+      ],
+      "destination": "https://www.plasterandrenderingsolutions.co.uk/get-quote",
+      "permanent": true
+    },
+    {
+      "source": "/quote/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?plasterandrenderingsolutions\\.com"
+        }
+      ],
+      "destination": "https://www.plasterandrenderingsolutions.co.uk/get-quote",
+      "permanent": true
+    },
+    {
+      "source": "/blank-page",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?plasterandrenderingsolutions\\.com"
+        }
+      ],
+      "destination": "https://www.plasterandrenderingsolutions.co.uk/get-quote",
+      "permanent": true
+    },
+    {
+      "source": "/blank-page/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?plasterandrenderingsolutions\\.com"
+        }
+      ],
+      "destination": "https://www.plasterandrenderingsolutions.co.uk/get-quote",
+      "permanent": true
+    },
+    {
+      "source": "/services-3",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?plasterandrenderingsolutions\\.com"
+        }
+      ],
+      "destination": "https://www.plasterandrenderingsolutions.co.uk/how-we-apply",
+      "permanent": true
+    },
+    {
+      "source": "/services-3/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?plasterandrenderingsolutions\\.com"
+        }
+      ],
+      "destination": "https://www.plasterandrenderingsolutions.co.uk/how-we-apply",
+      "permanent": true
+    },
+    {
+      "source": "/services/silicone",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?plasterandrenderingsolutions\\.com"
+        }
+      ],
+      "destination": "https://www.plasterandrenderingsolutions.co.uk/silicone-render-sheffield",
+      "permanent": true
+    },
+    {
+      "source": "/services/silicone/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?plasterandrenderingsolutions\\.com"
+        }
+      ],
+      "destination": "https://www.plasterandrenderingsolutions.co.uk/silicone-render-sheffield",
+      "permanent": true
+    },
+    {
+      "source": "/services/siliconerenders",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?plasterandrenderingsolutions\\.com"
+        }
+      ],
+      "destination": "https://www.plasterandrenderingsolutions.co.uk/silicone-render-sheffield",
+      "permanent": true
+    },
+    {
+      "source": "/services/siliconerenders/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?plasterandrenderingsolutions\\.com"
+        }
+      ],
+      "destination": "https://www.plasterandrenderingsolutions.co.uk/silicone-render-sheffield",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?plasterandrenderingsolutions\\.com"
+        }
+      ],
+      "destination": "https://www.plasterandrenderingsolutions.co.uk/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?plasterandrenderingsolutions\\.com"
+        }
+      ],
+      "destination": "https://www.plasterandrenderingsolutions.co.uk/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {

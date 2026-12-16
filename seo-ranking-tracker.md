@@ -66,8 +66,8 @@ GSC Performance → Pages before treating the content push as proven.
 | Aug 2026 (full month) | 109 | 9,810 | not given | from GSC's own monthly email, 8 Sep |
 | Sep 2026 (full month) | 91 | 7,260 | not given | GSC monthly email, read 7 Oct. Clicks −17%, impressions −26% vs Aug; 1 page with first impressions. Same month the map pack went 9th→2nd and GBP calls had their best month — this table is web search only. Cause not yet read: needs the Queries + Pages compare (Sep vs Aug) from GSC. |
 | Sep 2026 | 99 (28d) | 8,700 (28d) | 23.1 | (28d to 8 Sep) |
-| Oct 2026 | | | | |
-| Nov 2026 | | | | |
+| Oct 2026 (full month) | 94 | 7,510 | not given | GSC monthly email, 3 Nov (read 16 Dec). 5 pages with first impressions. |
+| Nov 2026 (full month) | 84 | 9,940 | not given | GSC monthly email, 8 Dec (read 16 Dec). Core-update month. 47 of the 84 clicks = the GBP link (`/?utm…gbp`, +38 vs Oct), bare homepage 11, chapeltown 3 → organic outside the listing ≈ 37. Top queries: plastering sheffield 4, local plasterers 4, plasterer sheffield 3. Mobile 51 / desktop 33. "415 pages with first impressions" vs 5 in Oct: unexplained (68 pages in the sitemap) — likely the .com change-of-address URLs; not read. |
 | Dec 2026 | | | | |
 
 ---
@@ -502,6 +502,7 @@ A move with one known change behind it is worth ten moves with four.
 | 28 Oct 2026 | **Website URL: `/grenoside-sheffield?utm…gbp` → back to the homepage, `/?utm_source=google&utm_medium=organic&utm_campaign=gbp`** (submitted by Chris, pending Google review at the time). Why: the link test closed with no homepage organic gain, and Chris pointed out the Grenoside page is a far weaker landing page (2 prices vs 43, 1 review vs 3, a "Grenoside is our home" hero for citywide map clickers). UTM kept so listing clicks stay separable in GSC; homepage canonical is the bare `/`. Compare listing-click conversion (enquiries) from here. | Chris |
 | 22 Nov 2026 | **Chat re-added**: WhatsApp `https://wa.me/447595399525` + texting `sms:+447595399525` (SMS set PRIMARY). Correct number this time — wa.me checked, opens a chat with +44 7595 399525. Restores the chat clicks lost since 7 Oct (Oct = 0, −100%). Read November/December chat clicks. Services: see next row. | Chris |
 | 22 Nov 2026 | **Predefined services added under Dry Wall Contractor** (section had ZERO on 2 Nov, unchanged 14 Nov; seen in Chris's editor screenshot 22 Nov): Ceiling repair · Drywall finishing · Drywall installation · Drywall repair · Insulation services · Plastering · Plaster repair (list may continue below the screenshot). Batches 1+2 and part of 3 in one go — one combined change for attribution. Name only, no descriptions (Sterling Sky test). ⬜ Confirm Textured ceiling removal + Stucco installation; ⬜ monocouche £65 → £70 (Plasterer section). Read the pack 24–72h after (Local Falcon, 20 Oct settings). | Chris |
+| 2 Dec 2026 ~21:55 | **TEST: all 9 services under Dry Wall Contractor REMOVED** (Ceiling repair, Drywall finishing, Drywall installation, Drywall repair, Insulation services, Plastering, Plaster repair, Stucco installation, Textured ceiling removal — the 22 Nov batch; the last 2 were below the 22 Nov screenshot). Category kept, now empty. Nothing else touched (Plasterer's custom services, chat link, categories, hours unchanged; Stucco contractor still has 0 services). Why: listing's daily impressions fell on 22 Nov (88–166 → 26–57/day), lost RENDER searches, kept plastering — see "2 Dec 2026 — THE CORE UPDATE READ". ⏰ **Read 9–12 Dec**: gbp filter, last 28 days, Chart.csv daily + render queries; note whether TrueFinish is still in the pack. Back within ~3–5 days = services were the cause (leave off); no change in 7–10 days = not the cause. No other GBP/site edit until read AND until the December 2026 core update (pre-announced 24 Nov, no date) finishes. Next test after this: services under Stucco contractor. | Chris |
 | ⏰ after 28 Oct | **QUEUED, not done:** (1) read the link test (whole-site GSC, vs the 20 Oct week-one row); (2) categories audit — screenshots of primary + additional; (3) services audit — swap custom services for Google's predefined ones, add missing predefined ones the site evidences, a few per dated batch; (4) Local Falcon 7×7 baseline if not already run. Chris, 20 Oct: "wait, just remember to do after the test". | — |
 
 ### 📊 GBP Performance baseline — Apr–Sep 2026, read 27 Sep (Sep has 3 days left)
@@ -566,6 +567,22 @@ Top searches: plasterer sheffield 35 · plaster 33 · rendering 33. 107 − (17 
 ⚠ Google's −7.8% implies Sep ≈ 116 interactions; the Sep FINAL row above read 64 off screenshots. Google's email
 counts bookings/directions differently or revised Sep — use Google's own month-on-month, don't mix the two.
 All October = before the 10 Nov core update.
+
+### 📊 November 2026 — GBP performance (Google's email, 6 Dec; read 16 Dec)
+
+| | Nov 2026 | vs Oct (Google's own %) |
+|---|---|---|
+| Profile views | 1,261 | −6% |
+| Searches showing the profile | 209 | +5% |
+| Interactions | 90 | (Oct 107) |
+| Website visits from profile | 41 | −18% |
+| Calls | 15 | −11% |
+| Chat clicks | 1 | (re-added 22 Nov) |
+
+Top searches: **stucco 53** · plaster 35 · plasterer sheffield 29 (Oct's top three had "rendering 33"; it is gone
+from Nov's top three, and "stucco" is new at the top). 90 − (15 + 41 + 1) = 33 directions/bookings. The listing's
+render-search loss from 22 Nov (see the 2 Dec read) is only 9 days of this month, so November understates it;
+December's email is the first full month after the services change and the 2 Dec removal test.
 
 ### 🔎 20 Oct 2026 — Winter plastering demand research (Chris: "more plaster jobs, I don't want to be outside all winter")
 
@@ -674,6 +691,47 @@ months (previous best 32, w/c 16 Aug; Sep–Oct ran 13–21). Daily 26–31 Oct:
 26 Oct, BEFORE the link went back to the homepage on 28 Oct, so the switch did not cause it. Homepage UTM link since
 28 Oct: 9 clicks / 288 impr / CTR 3.1% / pos 4.5 (Grenoside link over its 3 weeks: 31 / 1,939 / 1.6% / pos 3.8).
 4 days only — too few to call. Brand query `plaster and rendering solutions limited` 10 clicks in 3 months.
+
+### 📉 2 Dec 2026 — THE CORE UPDATE READ (rollout completed 24 Nov)
+Exports (Downloads, 2 Dec): `…2026-12-02.zip` = whole site 25 Nov–1 Dec; `…2026-12-02 (1).zip` = Page contains
+`utm_campaign=gbp`, same week (both are compare files whose 2nd range is a stray 31 May–30 Aug — ignore those columns).
+Baseline = `…2026-11-21 (2).zip` (31 Oct–9 Nov, 10 days). Compare per day: base 10 days, new 7.
+
+| | 31 Oct–9 Nov (per day) | 10–19 Nov rollout | 25 Nov–1 Dec (per day) |
+|---|---|---|---|
+| whole site clicks / impr | 3.7 / 491 | 2.4 / 316 | **2.4 / 494** |
+| GBP listing link clicks / impr / pos | 2.0 / 112 / 3.8 | 1.2 / 133 / 3.3 | **1.7 / 43 / 5.4** |
+
+- **The listing has dropped out of the pack for RENDER searches.** Listing impressions −61%/day. Its queries now are
+  plastering ones (`plasterer sheffield` pos 2.8, `plasterers in sheffield` 1.8); `rendering sheffield` 3 impr in 7 days.
+  Baseline render queries sat at pos 1.5–3 (`rendering service sheffield` 1.5, `rendering south yorkshire` 2.0,
+  `external rendering sheffield` 3.1) while the render PAGES ranked 23–34 → those positions were the pack. Now the
+  same queries show only organic pages at 45–62. ⚠ Inferred: the per-query listing baseline (31 Oct–9 Nov, gbp filter)
+  was not exported.
+- **Organic service pages fell further** after the rollout: `/rendering-sheffield` 23.2 → 40.3 (mid) → **55.1**,
+  `/silicone-render-sheffield` 25.2 → **53.7**, `/render-repair-sheffield` 34.1 → 49.6, `/plastering-sheffield`
+  13.1 → 21.4 → **24.5**, homepage 17.5 → **33.5**, `/ewi-sheffield` 30.5 → 50.4, `/monocouche-render-sheffield` 24 → 51.
+  Same pages in both windows, impression-weighted: **+15.9 places worse**; same queries **+23.4**.
+- **Held or rose:** `/norton-sheffield` 42.6 → **10.8** (new: silicone render norton, house rendering in norton),
+  `/rotherham-south-yorkshire` 18.6 → 21.0, `/lath-and-plaster-sheffield` 37 → 25.8, `/silicone-render-vs-monocouche`
+  49.4 → 33.7, `/about` 6.8 → 8.2. Plastering pack terms held: `plasterer sheffield` 9.4 → 7.2 overall.
+- **Attribution is mixed for the pack:** the GBP predefined-services batch went on 22 Nov, between the rollout and this
+  window. The organic fall is the update (GBP edits don't move organic). The pack loss on render could be either →
+  needs the listing's DAILY chart (gbp filter, last 3 months, export Chart.csv) to date the drop.
+- **DATED (listing daily chart, `…2026-12-02 (2).zip`, gbp filter, 3 months):** through the whole rollout the listing
+  was normal or up — 10–21 Nov 88–166 impr/day, pos 2.7–4.4. **It drops on 22 Nov** (63, pos 5.3), 23 Nov 77, then
+  26–57/day from 24 Nov. Not a weekday effect (previous Sundays 25 Oct 101, 1 Nov 88, 8 Nov 110, 15 Nov 111).
+  22 Nov = the day the 7 predefined services + chat link went on. Timing points at the GBP edit, not the update — but
+  the update's last 3 days overlap, so not proof. Clicks held better than impressions (1.7/day, CTR 4–8%): the lost
+  impressions were render searches that rarely clicked the listing.
+- **Indexing read (2 Dec, Chris's screenshot):** "Crawled – currently not indexed" = **2**: `/lodge-moor-sheffield`
+  (last crawled 9 Aug) and `/privacy` (8 Jul). **All 6 pages rewritten 4 Nov have LEFT the list and are getting
+  impressions 25 Nov–1 Dec** (loxley 4 @18, ecclesfield 5 @12, southey 6 @28, mosborough 2 @16, crystal-peaks 7 @69,
+  woodseats 13 @47) and `/render-cleaning-sheffield` 29 impr @46 → indexed. **Lodge Moor is NEW to the list**: 19 impr +
+  1 click in the 3 months to 19 Nov, 0 now; the count went 0 → 2 around 14 Nov, mid-rollout. Action: Request indexing
+  only (no copy edit until after the December update). /privacy not indexed = fine.
+- ⛔ Norton is now the best-ranking area page: **do NOT do the planned "rewrite Norton's 18 shared sentences"** without a
+  fresh decision — it was a fix for a page that no longer has the problem.
 
 ### ⚠ 21 Nov 2026 — Google's November 2026 core update (started 10 Nov): what it changes about our reads
 
