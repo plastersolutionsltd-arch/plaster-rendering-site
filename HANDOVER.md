@@ -109,8 +109,9 @@ without its own rule lands on a .co.uk 404.
 Also read 16 Dec: GSC Oct/Nov monthly emails + GBP November report → `seo-ranking-tracker.md` (GSC Monthly Snapshot,
 "📊 November 2026 — GBP performance"). The **December 2026 core update had NOT started** by 15 Dec (secondary trackers;
 check Google's Search Status Dashboard). A **spam update ran 8–9 Dec**, overlapping the GBP services test read window.
-⏰ The GBP services-removal test read (due 9–12 Dec) has NOT been done — needs Chris's GSC export (gbp filter, last 28
-days, Chart.csv).
+✅ GBP services-removal test READ 16 Dec (`seo-ranking-tracker.md` "🧪 16 Dec 2026"): render searches came back at
+pack positions (3.9 → 12 impr/day, pos ~2) but total listing impressions did not (49 → 43/day; likely December).
+Verdict partial; services stay OFF; no further GBP edits until the December core update has run and been read.
 
 ## 2 Dec 2026 — monthly checks: core update read, GBP services test, indexing, GA4
 

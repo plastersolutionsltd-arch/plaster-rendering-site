@@ -692,6 +692,39 @@ months (previous best 32, w/c 16 Aug; Sep–Oct ran 13–21). Daily 26–31 Oct:
 28 Oct: 9 clicks / 288 impr / CTR 3.1% / pos 4.5 (Grenoside link over its 3 weeks: 31 / 1,939 / 1.6% / pos 3.8).
 4 days only — too few to call. Brand query `plaster and rendering solutions limited` 10 clicks in 3 months.
 
+### 🧪 16 Dec 2026 — GBP services-removal test READ (services off 2 Dec ~21:55)
+Exports (Downloads, 16 Dec, both Page contains `utm_campaign=gbp`): `…2026-12-16.zip` = last 3 months daily;
+`…2026-12-16 (1).zip` = 3–14 Dec. Compared with `…2026-12-02 (1).zip` (same filter, 25 Nov–1 Dec).
+
+| Listing (gbp link) | impr/day | clicks/day | position (impr-weighted) |
+|---|---|---|---|
+| 7 Oct–9 Nov | 96 | 1.71 | 3.9 |
+| 10–21 Nov (core update rolling) | 127 | 1.17 | 3.4 |
+| 22 Nov–2 Dec (services ON) | 49 | 1.36 | 5.1 |
+| **3–14 Dec (services OFF)** | **43** | **0.58** | **4.1** |
+| 7–14 Dec | 49 | 0.62 | 3.7 |
+
+Named queries (GSC hides the rest), impressions per day:
+
+| | all named | render | stucco | plaster |
+|---|---|---|---|---|
+| 25 Nov–1 Dec (ON) | 23.4 | 3.9 | 2.6 | 15.6 |
+| **3–14 Dec (OFF)** | 27.8 | **12.0** | 7.8 | 8.9 |
+
+- **Render searches came back after the removal, at pack positions:** renderers near me 20 @3.4, rendering companies
+  near me 14 @2.4, rendering company near me 10 @1.9, rendering plastering 9 @2.8, exterior / external (wall) rendering
+  near me 4–5 each @2, rendering sheffield 4 @2, rendering service sheffield 2 @1, rendering south yorkshire 2 @1.5.
+  Before (25 Nov–1 Dec) render was 3.9/day; now 12/day. Position recovered 5.1 → 3.7 from 7 Dec.
+- **Total listing impressions did NOT come back** (43/day vs 96–127 before 22 Nov), and clicks halved (7 in 12 days).
+  Plastering searches fell 15.6 → 8.9/day. December seasonality is the likely reason for the total, but there's no
+  December 2025 gbp data to prove it (the UTM link only started 7 Oct). A spam update ran 8–9 Dec, inside this window.
+- **Verdict: partial.** By the rule set on 2 Dec (back within 3–5 days = services were the cause) the total failed,
+  but the specific loss — render searches — reversed. Services stay OFF. The "Stucco contractor services" test is NOT
+  next: no GBP edits until the December core update has run and been read (not started as of 15 Dec).
+- "Stucco" searches are growing (hire stucco repair 51 @2.7, best stucco repair service 18, cheap stucco repair 11),
+  0 clicks. Category-driven US-term impressions; harmless, not worth acting on.
+- Re-read in January alongside the core-update read: same filter, daily Chart.csv, compare January with 7 Oct–21 Nov.
+
 ### 📉 2 Dec 2026 — THE CORE UPDATE READ (rollout completed 24 Nov)
 Exports (Downloads, 2 Dec): `…2026-12-02.zip` = whole site 25 Nov–1 Dec; `…2026-12-02 (1).zip` = Page contains
 `utm_campaign=gbp`, same week (both are compare files whose 2nd range is a stray 31 May–30 Aug — ignore those columns).
