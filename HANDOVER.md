@@ -113,6 +113,25 @@ check Google's Search Status Dashboard). A **spam update ran 8–9 Dec**, overla
 pack positions (3.9 → 12 impr/day, pos ~2) but total listing impressions did not (49 → 43/day; likely December).
 Verdict partial; services stay OFF; no further GBP edits until the December core update has run and been read.
 
+**December so far (1–14 Dec) vs before — worse on what brings work** (Chris asked 16 Dec):
+
+| | Oct | Nov | Dec 1–14 |
+|---|---|---|---|
+| Listing shown per day (gbp filter) | 89 | 100 | 44 |
+| Listing → site clicks | 40 (25 days) | 47 | 7 |
+| Website quote forms (Formspree emails) | ~10 | ~8 (10 Nov evening ones were tests) | 2 (Reanna 4 Dec, Mulualem 10 Dec) |
+
+Whole-site impressions are UP (~400–550/day in Dec vs ~250 Sep–Oct, read off Chris's GSC screenshot) but the service
+pages sit ~50 since the November update, so they don't click. December calls/chat: wait for Google's GBP email (early Jan).
+
+**"Is the plastering services harming render search?" (Chris, 16 Dec) — answer given:** NOT the original Plasterer
+custom services — they were on the listing while render ranked 1.5–3 before 22 Nov. The suspect is the 22 Nov
+Dry Wall Contractor batch of 9 (it went on → render dropped; came off 2 Dec → render returned). Which of the 9 can't
+be told (added/removed together). Trade-off: plastering searches fell 15.6 → 8.9/day after removal (may be December).
+**Plan agreed as advice, not yet decided by Chris:** keep the original plastering services; never re-add the drywall
+batch; change nothing now; IF January shows plastering still weak, add back ONLY "Plastering" + "Plaster repair" (after
+the December core update), then watch render for a week.
+
 ## 2 Dec 2026 — monthly checks: core update read, GBP services test, indexing, GA4
 
 Full numbers in `seo-ranking-tracker.md` ("📉 2 Dec 2026 — THE CORE UPDATE READ" + the GBP change log row).
