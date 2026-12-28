@@ -807,6 +807,10 @@ Acting on the 28 Dec audit above (generic area copy + one machine voice + unveri
 - ⬜ Open with Chris: the S17 EWI case study says S17 but its schema names Millhouses (S7), so it isn't linked from any area
   page yet; scaffolding own team vs customer pays the scaffolder; mist coat ratio; whole-house plastering time; EWI semi
   price (homepage £9,000-£14,000 vs EWI page £8,000-£12,000).
+- ✅ All five answered by Chris the same day and applied live (case study linked from Totley/Dore/Millhouses, only scaffolding
+  is a separate firm, no mist coat ratio, time "depends on size", EWI semi £9,000-£14,000 everywhere).
+- ✅ /faq (28 answers, visible = schema) and /how-we-apply (incl. the hidden HowTo step data) rewritten plain, live d6b3cc5.
+  Still not rewritten: case studies, /pricing, /rendering-cost-sheffield. Read /faq + /how-we-apply with the rest ~25 Jan 2027.
 
 ### 🧪 16 Dec 2026 — GBP services-removal test READ (services off 2 Dec ~21:55)
 Exports (Downloads, 16 Dec, both Page contains `utm_campaign=gbp`): `…2026-12-16.zip` = last 3 months daily;
