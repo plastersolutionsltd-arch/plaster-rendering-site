@@ -9,6 +9,19 @@ Static HTML on Vercel, auto-deploys from `main`. 66 HTML files at the repo root,
 
 ---
 
+## Keep the laptop awake while we work, let it sleep when the task is done (Chris, 15 Oct, 8 Nov, 13 Nov, 28 Dec)
+
+Chris, 28 Dec: *"keep awake laptop when we are working sleep when we finish a task"*. Same rule as the SaaS repo HANDOVER.md.
+
+- **Start of real work in a turn:** keep the Mac and screen awake, tied to a marker, with a 2-hour safety cap:
+  `M=<scratchpad>/awake.done; rm -f $M; nohup caffeinate -dimsu sh -c "end=\$((\$(date +%s)+7200)); until [ -f $M ] || [ \$(date +%s) -ge \$end ]; do sleep 5; done" >/dev/null 2>&1 &`
+- **Long session:** before long steps, check `pgrep -fl "caffeinate -dimsu"` and re-arm if the 2h cap ran out.
+- **Task finished and I'm handing back to Chris:** `touch $M`, then `pgrep -fl caffeinate` must print nothing.
+  A turn that ends with a push or check still running in the background is NOT finished: keep it on.
+- Never a bare timed `caffeinate -t`: one left over from an earlier session once kept the Mac awake for hours.
+
+---
+
 ## The traps. Read these before touching anything.
 
 ### 1. Caching: `immutable` without a hashed filename strands people for a year
