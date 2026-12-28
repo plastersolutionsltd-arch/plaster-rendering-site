@@ -819,6 +819,9 @@ Acting on the 28 Dec audit above (generic area copy + one machine voice + unveri
 - 💷 28 Dec (late): Chris said change the area pages now. 31 area pages + render-repair + monocouche got the new typical-house
   prices (semi from ~£5,950 mono / ~£8,000 full silicone, Ecorend), live 7e4aa0e. Dates not bumped. ⚠ When reading the
   ~25 Jan GSC window, remember the area pages had this 2-line price edit on 28 Dec as well as the rewrite.
+- ✅ 28 Dec (last): comparison page rewritten (invented examples + false rainfall/planner claims out), footer tagline plain on
+  61 pages, "written quote within 24 hours" removed everywhere (reply-within-24h kept), live 458ff04. STOP editing now until
+  the ~25 Jan read, except new real jobs.
 
 ### 🧪 16 Dec 2026 — GBP services-removal test READ (services off 2 Dec ~21:55)
 Exports (Downloads, 16 Dec, both Page contains `utm_campaign=gbp`): `…2026-12-16.zip` = last 3 months daily;
