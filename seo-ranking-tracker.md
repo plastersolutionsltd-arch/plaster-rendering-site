@@ -1427,3 +1427,16 @@ still-relevant page** — "you can still dominate both". Their pack rankings imp
 Profile."* The GBP shows 3 Rocher Close, a home address customers don't visit. That is the most common cause of
 trade-listing **suspensions** (usually triggered by a re-verification or a competitor report). Hiding it would cost
 the "address showing" factor (#7). Chris's call; flagged, not acted on.
+
+### 🖼 28 Dec 2026 — photo + caption audit (cdfc731, 27d0af0) — LIVE
+Chris: "use CHAS logo, remove Doncaster, lighten dark images… check them all, we can't have images wrong and text wrong".
+- Badge: CHAS logo (was the SafeContractor logo labelled CHAS). Doncaster gone from every footer, the homepage FAQ/schema, dry-lining, sand-cement schema.
+- 4 sideways photos made upright (malin-bridge, meersbrook, loxley, sand-cement). Sand-cement also had a CSS `rotate(90deg)` hack that turned the corrected photo sideways again on every screen — removed. Only other rotation site-wide = the deliberate -3° straightening of sandygate-silicone2.
+- Privacy: house numbers 113 (with street plaque), 74, 46, 118, 39 and a car plate blurred into new files; the 13 unblurred originals DELETED from the site (404 live; still in git history). Final 6x6-tile OCR over 104 exterior photos found nothing else.
+- ~20 area-hero captions named the wrong place: each photo matched to its source file by image hash, captions now say the real job. "The photo above is…" lines fixed: Millhouses → Fulwood S10, Worrall → Dronfield bungalow, Totley → the S17 case-study bungalow itself. "Review above" → "below" on Meersbrook + Nether Edge.
+- Cards: render-repair Wentworth card removed (interior photo on a render card), Hillsborough → shop front; silicone/mono card house types + photos corrected; Wentworth S62 = near Rotherham, not Sheffield.
+- Projects gallery: all 57 entries describe what each photo shows, brand chips only on Sandygate (Ecorend Marble White), duplicate removed, "64+" → 57, "Sandygate Road" street gone.
+- sitemap.xml image entries (48) rebuilt from what each page actually shows — 30+ named another job's photo/place.
+- Headers lightened where text stays readable (ceiling, dry lining, monocouche, sand-cement, EWI, rendering); plastering, silicone, render-repair, lath, insulated board kept dark (lighter dropped small text below 4.5:1).
+- Dates: only /projects lastmod bumped. sync-dates false positives now 5 (+ sand-cement).
+- ⛔ OPEN for Chris (not guessed): Firth Park card Baumit?; Stannington card Baumit?; render-repair "stripped and replaced" stories real jobs?; Chesterfield Ecorend Light Buff or Baumit?; pebbledash before + basecoat same house?; Ecclesall over pebbledash?; area3/4/5 plastering photo locations; brand chips on service-page cards unverified. Homepage trim, filler bullets, 120 vs 100+ counts, logo tagline wait until after the ~25 Jan read.
