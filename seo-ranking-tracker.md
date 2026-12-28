@@ -692,6 +692,100 @@ months (previous best 32, w/c 16 Aug; Sep–Oct ran 13–21). Daily 26–31 Oct:
 28 Oct: 9 clicks / 288 impr / CTR 3.1% / pos 4.5 (Grenoside link over its 3 weeks: 31 / 1,939 / 1.6% / pos 3.8).
 4 days only — too few to call. Brand query `plaster and rendering solutions limited` 10 clicks in 3 months.
 
+### 🔗 28 Dec 2026 — GSC Links, "Latest links" export (`…-Latest links-2026-12-28.csv`), first time ever read
+24 linking pages from ~14 sites, ALL automated directories/aggregators: yellowtom (2), cylex-uk Birmingham (3, other
+firms' pages = "nearby" widgets), acompio, fixalista (2), besthomeexperts, constructionmate, ratedtraders (2),
+trustpilot (2), 118businessdirectory (2), top5trades (4 Sheffield-area lists), topratedplasterers, yell (Mar),
+mylocalservices, yandex maps.
+- **Bad links RULED OUT** as the cause of the whole-site fall: no paid/keyword-anchored links, nothing spammy beyond
+  harmless directory scrapes. Don't re-open.
+- **But there are no real links at all**: no Sheffield website, newspaper, supplier, manufacturer, club, customer
+  business or trade body links to P&R. Every link is a listing that exists for every plasterer. Links are ~24% of
+  organic ranking (Whitespark 2026). This is the authority gap behind "rivals with weaker sites rank better".
+- Checkatrade, MyBuilder and Facebook don't appear (platforms often don't link out); don't conclude their website
+  field is empty without looking.
+
+### 🔎 28 Dec 2026 — page 1 as Chris sees it (his screenshots: Grenoside, signed in to Google, Chrome + a GBP extension)
+| search | Maps pack | organic page 1, in order |
+|---|---|---|
+| plasterers in sheffield | (not in shot) | Checkatrade (plastering services), Checkatrade (plasterers), [PAA], R.W Pro Plastering, **P&R homepage (~4th)**, TrustATrader, Jaxson Plastering, Yell, Facebook S Hartley Plastering, HaMuch |
+| plastering sheffield | (not in shot) | Checkatrade, R.W Pro, **P&R homepage (~3rd)**, sheffieldplasteringservices.co.uk, MyBuilder (304 reviews), Facebook J.S. Plastering (Meersbrook), Jaxson |
+| ceiling plastering sheffield | JSL (57, "Open 24 hours"), **P&R #2 (120)**, Smoothcoat (92) | **P&R /ceiling-plastering #1**, Checkatrade, Range Plastering (Nether Edge), MyBuilder, Jaxson, [PAA], plasterceilingroses.com, Raven Plastering, Facebook S Hartley |
+
+- On HIS screen P&R is top 5 on all three. GSC (everyone who searched) says: plasterers in sheffield 35.2 (28 days),
+  plastering sheffield 10.8 (90 days), /ceiling-plastering page 56.8 (its broad "near me" queries, not this one).
+  Gap = where the searcher stands (+ signed-in personalisation): north Sheffield sees him, the rest of the city doesn't.
+- About half of page 1 is directories/platforms (Checkatrade ×2, TrustATrader, Yell, MyBuilder, HaMuch) + Facebook pages.
+  Trade sites above/around him: R.W Pro (S12), Jaxson, Range (Nether Edge), Raven, sheffieldplasteringservices — all
+  plastering-only firms. For plasterer searches Google picks P&R's HOMEPAGE, whose snippet leads "Silicone render,
+  monocouche, EWI & internal plastering" (render first).
+- ⬜ What the rest of the city sees: screenshots from jobs in S8/S11/S2; Local Falcon grid re-run for Maps.
+
+### 🔬 28 Dec 2026 — "we're going backwards": whole-site audit after two core updates
+Chris: stop going over distance; a year stuck, rivals with weaker sites rank better. Measured on the repo (= live, last
+deploy eb1671c), 68 sitemap pages:
+- **Two core updates in a row moved the WHOLE site down** on the same searches (plastering 11.8 → 20.7 → 28.4), main
+  pages AND area pages. The 2 Dec report's "not a site-wide judgement" rested on the area pages holding; December broke that.
+- **Area pages (40):** 700–1,240 words, 3 images each, generic local copy ("Gleadless is dominated by 1970s and 1980s
+  brick semis", "have completed silicone render and EWI jobs throughout the neighbourhood"); avg 38% of 8-word phrases
+  shared with another area page (Norton 91%, High Green 10%). 27 of 40 had 0–1 impressions in 19–26 Dec.
+- **Similarity and on-page reviews do NOT explain which area pages rank** (pages with a real review: median pos 52;
+  without: 25; low-impression noise). Dropped, don't re-open.
+- **Writing voice:** ~1.5 em-dashes per 100 words on every page (machine-writing tell); keyword density normal
+  (Sheffield 1.06/100w); stock phrases rare. Whole site written in one voice over a year.
+- **PlasterFlow (since mid-2026, 93 jobs incl. 49 declined):** work clusters S35 15, S6 12, S10 11, S11 6, S5 5, S8 5;
+  S12 (Gleadless) 1. Area pages' "we've done jobs throughout X" claims are unverified, not disproven (older jobs not in it).
+- **Links never measured** from GSC (only the June directory audit). Sterling Sky ties the worst site-wide local
+  demotions to links. ⬜ GSC Links export needed.
+- Leading explanation (reasoned, NOT proven): Google's core-update quality judgement is site-wide; 40 generic area pages
+  + one machine voice + little first-hand proof weigh on every page. The fix is fewer, real, first-hand pages, not more.
+  Plan given to Chris 28 Dec (see chat / memory project_pr_core_update_nov2026).
+
+### 📉 28 Dec 2026 — December core update (2–18 Dec) read, LISTING HALF ONLY
+Google: December 2026 core update ran 2 Dec → complete 18 Dec (start confirmed only 16 Dec, so the 3–14 Dec services
+read sat inside it). January 2027 core update pre-announced 16 Dec, no date, "freshness + longer queries".
+Export `…2026-12-28.zip` = gbp filter, 3–26 Dec, daily. 15–26 Dec queries = this file minus `…2026-12-16 (1).zip`
+(3–14 Dec), same bucket rule on both (stucco > render > plaster/skim).
+
+| Listing (gbp link) | impr/day | clicks/day | position |
+|---|---|---|---|
+| 7 Oct–9 Nov | 96 | 1.71 | 3.9 |
+| 3–17 Dec (update rolling) | 44 | 0.67 | ~4.1 |
+| **19–23 Dec (after the update, pre-Christmas)** | **56** | **1.0** | **~3.7** |
+| 24–26 Dec | 22 | 0.33 | 3.4–4.4 |
+
+| named queries, impr/day | plaster | render | stucco |
+|---|---|---|---|
+| 3–14 Dec | 6.8 | 12.0 | 7.8 |
+| 15–26 Dec (incl. Christmas) | 3.3 | 9.6 | 17.7 |
+
+- Plastering searches still rank TOP 3 when the listing shows: plasterer sheffield ~2.0, sheffield plasterer 1.7,
+  plasterers sheffield 2.5 (15–26 Dec). Fewer plastering searches = Christmas (Trends: Dec is the year's low, 56 vs Jan 79),
+  not a pack loss. So the listing is NOT the plastering problem; the organic page is (/plastering-sheffield ~25 on 2 Dec).
+- "Stucco" US-term impressions doubled (hire stucco repair 167 @2.2); 0 clicks, harmless, from the Stucco contractor category.
+- **Organic half** (`…2026-12-28 (1).zip`, whole site, 19–26 Dec, 8 days) vs 31 Oct–9 Nov (`…11-21 (2)`) and 25 Nov–1 Dec
+  (`…12-02`): site 1.5 clicks / 551 impr per day (was 3.7 / 491, then 2.4 / 494), daily avg position 39–43.
+  **The December update pushed the organic pages down AGAIN, plastering pages worst** (pos: before Nov → after Nov → after Dec):
+  /plastering-sheffield 13.1 → 24.5 → **32.5**; /ceiling-plastering 9.2 → 21.8 → **56.8**; /dry-lining 8.4 → 20.6 → **52.9**;
+  /insulated-plasterboard 14.9 → 28.3 → **51.8**; /lath-and-plaster 37 → 25.8 → 56; homepage 17.5 → 33.5 → 32.1;
+  /rendering-sheffield 23 → 55 → 65; suburb pages to 84–93 (gleadless, millhouses, grenoside, chapeltown, woodseats, southey).
+  Held/rose: /norton 10.5, /plastering-cost 11.4 (3 clicks), /ewi 50 → 42, /render-cleaning 46 → 38, /rotherham 24,
+  /planning-permission 7. Plastering queries, same-query impression-weighted: **11.8 → 20.7 → 28.4**. Blended
+  pack terms held page 1: plasterer sheffield 7.2, plasterers sheffield 8.9, sheffield plasterer 7.6; lost:
+  plasterers in sheffield 9 → 26 → 36, plastering and rendering 7.6 → 28 → 45, plastering solutions 22 → 17 → 46.
+  ⚠ Christmas week: positions are less seasonal than clicks, but the suburb pages' 84–93 may be new deep impressions
+  (odd far-away queries appear: "plaster skimming four oaks" @45); no per-page same-query split in this export.
+  The listing link took 6 of the 12 clicks.
+- **28 Dec, Chris's Google screenshot, `plasterers in sheffield`:** two Checkatrade list pages sit near the top
+  ("Find 22 Plastering Services in Sheffield", 5.0 (155); "Find 24 Plasterers in Sheffield", 5.0 (156)). The GSC panel
+  on the results page: 28 days 262 impr, 0 clicks, pos 35.2 (+15.7 worse) = matches the export. Checkatrade's pages
+  403 to automated fetches, so whether P&R is on those lists (and where) is Chris's check, not mine.
+- **Advice changed 28 Dec:** do NOT add Plastering/Plaster repair back to GBP. The listing already ranks top 3 for
+  plastering, so the 16 Dec idea fixes nothing and risks the render loss again. Next: who holds page 1 now (Chris's
+  screenshots, automation is blocked), then fresh first-hand plastering jobs on /plastering-sheffield, /ceiling-plastering,
+  /dry-lining before the January 2027 (freshness) update starts.
+
+
 ### 🧪 16 Dec 2026 — GBP services-removal test READ (services off 2 Dec ~21:55)
 Exports (Downloads, 16 Dec, both Page contains `utm_campaign=gbp`): `…2026-12-16.zip` = last 3 months daily;
 `…2026-12-16 (1).zip` = 3–14 Dec. Compared with `…2026-12-02 (1).zip` (same filter, 25 Nov–1 Dec).
