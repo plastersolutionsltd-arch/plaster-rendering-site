@@ -99,6 +99,23 @@ google-analytics. A loose `/formspree\.io/` regex also matches GA's collect URL,
 localhost visits in GA4. Never send a real submission without telling Chris: it emails him (and, unintercepted,
 adds a job to his live PlasterFlow account).
 
+## 28 Dec 2026 (late) — redesign audit → `REDESIGN-PLAN.md`; quote page had 4 FAKE reviews
+
+Chris asked for a design audit + full plan ("lose things we don't need, repeated items, general upgrade").
+**The plan is `REDESIGN-PLAN.md` (repo root, not deployed).** Agreed timing to propose: Phase 0 factual fixes now;
+build the redesign on a Vercel PREVIEW branch in January; ship only after the ~25 Jan GSC read.
+
+- ⛔ **`get-quote.html` carried 4 invented testimonials** (Sarah Mitchell, Michael Thompson "Derbyshire", Emma
+  Rodriguez, David Wilson) from the March 2026 template, plus "200+ customers", "since 2015", "leading specialists"
+  and a "quotes within 24 business hours" FAQ. Replaced with 4 verbatim reviews from reviews-source.md (Andy Hartley,
+  Paul S, Gary Mason, David Mclean), claims removed. Every other review name on the site matched the source files.
+  **Self-contained pages (13) were never in the review/claims sweeps — check them first next time.**
+- Chris 28 Dec: **approved applicator for Mapei and Johnstone's too** (six brands with K-Rend, Ecorend, Weber,
+  Baumit). Mapei = `images/brands/silicone-render-brand-logo.webp`, Johnstone's = `ewi-manufacturer-logo.webp`.
+  Homepage strip still lacks those two (Phase 0 to-do).
+- Homepage "View All 58 Projects" → 57.
+- These three edits were made locally; the push waited for Chris's OK (check `git log origin/main..` / `git status`).
+
 ## 28 Dec 2026 — whole site rewritten plain, photo + caption audit, pricing hero fixed. NOW: STOP until ~25 Jan 2027
 
 **Decision with Chris: no more site edits until the GSC read around 25 Jan 2027** (and after the January core
