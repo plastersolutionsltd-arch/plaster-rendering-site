@@ -99,6 +99,50 @@ google-analytics. A loose `/formspree\.io/` regex also matches GA's collect URL,
 localhost visits in GA4. Never send a real submission without telling Chris: it emails him (and, unintercepted,
 adds a job to his live PlasterFlow account).
 
+## 28 Dec 2026 — whole site rewritten plain, photo + caption audit, pricing hero fixed. NOW: STOP until ~25 Jan 2027
+
+**Decision with Chris: no more site edits until the GSC read around 25 Jan 2027** (and after the January core
+update), except adding new real jobs from his photos. He said 28 Dec: *"we are happy with the site now"*.
+Day-by-day detail is in `seo-ranking-tracker.md` (entries "✍", "🖼 28 Dec 2026").
+
+**What went live 28 Dec** (commits 328e8c5 … 13d66bc, then the pricing hero):
+- Plain rewrite of 11 service pages, homepage, rendering page, all 41 area pages, FAQ, how-we-apply, pricing,
+  rendering-cost, both case studies, the comparison page. Prices = Ecorend (mono from £70/m², full silicone
+  £95/m², "other brands may differ"); **£250 minimum on any plastering job** (his day rate); footer tagline
+  changed; "written quote within 24 hours" removed, "we'll get back to you within 24 hours" KEPT (Chris confirmed).
+- Photo + caption audit: CHAS badge is the real CHAS logo (was SafeContractor art); Doncaster gone site-wide
+  (footers, homepage FAQ/schema, dry-lining, sand-cement schema); 4 sideways photos upright; house numbers
+  113/74/46/118/39 + a car plate blurred into new files and the **13 unblurred originals deleted** (404 live,
+  still in git history); ~20 area-hero captions corrected by matching every photo to its source file by image
+  hash; gallery rewritten (57 entries, filter counts 57/17/14/8/16/2); sitemap `<image:image>` entries (48)
+  rebuilt from what each page actually shows. Brands confirmed by Chris: Firth Park = Baumit, Stannington = Ecorend.
+- Pricing hero (Chris spotted it, screenshot 28 Dec): photo was `opacity:0.15` under a 90% black overlay since
+  March → `opacity:0.9`, phone overlay .86/.72/.66 → .78/.62/.56. Band brightness 12 → 42 desktop / 45 phone
+  (service pages sit 40–45). Smallest text contrast measured after: 5.0:1 desktop, 5.1:1 phone (need 4.5).
+
+**Traps found 28 Dec — read before the next image or caption job:**
+1. **The hero-darkness check only saw `<img>` heroes.** `pricing.html` paints its photo as a CSS
+   `background-image` on `.hero-bg-img`, so both the 18 Sep audit and the 28 Dec one skipped it without saying
+   so, and it sat at 15% for nine months. Measure the **rendered** first screen of every page with text made
+   transparent, whatever builds the hero (scratchpad `herobright.py` did this: 70 pages, pricing 12 vs 34–71).
+   Pages with NO photo (projects, faq, about, get-quote, privacy, thank-you: 8–26) are dark by design.
+2. **A CSS transform can undo a photo fix.** sand-cement had `.hero-img{transform:rotate(90deg) scale(1.85)}`
+   to stand the old sideways photo up; once the file was made upright, the rule turned it sideways again on every
+   screen. After replacing any image, scan computed transforms. Only other rotation now: a deliberate −3° on
+   `sandygate-silicone2` (straightens a leaning shot).
+3. **Captions aren't only in `alt`.** Body text points at photos: "the photo above is monocouche we did in X",
+   "the review above". Four of these were wrong (Millhouses was Fulwood, Worrall was Dronfield, Totley was the
+   S17 case-study bungalow itself, two "review above" sat above nothing). Grep body text for
+   `photo above|pictured|review above|this house` after any photo swap.
+4. `sync-dates.py --check` false positives are now **5**: planning-permission, render-cleaning,
+   render-over-pebbledash, rendering-in-winter, **sand-cement** (hero swap + CSS fix, not new content). Rule
+   stands: an image/alt/≤4-line edit is not a content update, do not bump dates for it.
+
+**Open for Chris (not blocking, ask only if he raises them):** render-repair "stripped and replaced" card stories
+real?; Chesterfield gallery Ecorend Light Buff or Baumit?; pebbledash before + basecoat same house?; Ecclesall
+over pebbledash?; area3/4/5 plastering photo locations; other brand chips on service-page cards. Held until after
+the January read: homepage trim, filler bullets, 120 vs "100+" review counts, logo tagline.
+
 ## 16 Dec 2026 — the .com "Not found (404)" email: old Wix URLs; 12 redirects added
 
 Google Search Console emailed on 14 Dec: "New reason preventing your pages from being indexed — Not found (404)" for
