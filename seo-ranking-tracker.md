@@ -810,7 +810,10 @@ Acting on the 28 Dec audit above (generic area copy + one machine voice + unveri
 - ✅ All five answered by Chris the same day and applied live (case study linked from Totley/Dore/Millhouses, only scaffolding
   is a separate firm, no mist coat ratio, time "depends on size", EWI semi £9,000-£14,000 everywhere).
 - ✅ /faq (28 answers, visible = schema) and /how-we-apply (incl. the hidden HowTo step data) rewritten plain, live d6b3cc5.
-  Still not rewritten: case studies, /pricing, /rendering-cost-sheffield. Read /faq + /how-we-apply with the rest ~25 Jan 2027.
+  Read /faq + /how-we-apply with the rest ~25 Jan 2027.
+- ✅ /pricing, /sandygate-silicone-render-case-study, /s17-ewi-case-study rewritten plain, live ab871e9 (price data now matches
+  the visible prices, plastering prices added to /pricing, case-study Service data no longer says "Case Study Template").
+  Only /rendering-cost-sheffield is left. OPEN for Chris: one figure for a typical semi in render (three different ranges live).
 
 ### 🧪 16 Dec 2026 — GBP services-removal test READ (services off 2 Dec ~21:55)
 Exports (Downloads, 16 Dec, both Page contains `utm_campaign=gbp`): `…2026-12-16.zip` = last 3 months daily;
