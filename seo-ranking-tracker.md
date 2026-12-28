@@ -786,6 +786,28 @@ Export `…2026-12-28.zip` = gbp filter, 3–26 Dec, daily. 15–26 Dec queries 
   /dry-lining before the January 2027 (freshness) update starts.
 
 
+### ✍ 28 Dec 2026 — the rewrite SHIPPED: 11 service pages, homepage, rendering, ALL 41 area pages (live, verified)
+Acting on the 28 Dec audit above (generic area copy + one machine voice + unverified claims). All pushed and checked live.
+- **Plain voice everywhere touched:** em-dashes 0 in body/alt/meta on every rewritten page; fluff words out
+  (dramatically, transform, gold standard, crack-proof, 500+, "regularly", "every week", "most popular", "we've completed many").
+- **Wrong or unverified claims removed:** "inter-war/1930s semis built with solid walls" (they have cavities: cavity fill first
+  is now the advice), 10-/15-year guarantees (contradicted the 25-year warranty), "90mm boards", EPC band promises, SAP,
+  "any RAL colour", "hundreds of colours", "we don't sub-contract" (except Grenoside/Norton, see open questions),
+  "many customers have us back", booking lead times, colour samples at every survey.
+- **£250 minimum** on every plastering price, visible text and schema (lowPrice/minPrice) site-wide, and stated on all 41 area pages.
+- **Area pages now carry their own local facts** (e.g. Malin Bridge where the Rivelin meets the Loxley, Firth Park/Mark Firth 1875,
+  Stocksbridge/Samuel Fox 1842, Wadsley Park Village on the old Middlewood Hospital site) and point to their own real
+  review/photo where one exists. The shared 39-page CTA block is gone. Meta descriptions lead with plastering.
+- **Privacy fix:** Southey photo alt named a customer's street. Removed (only instance on the site).
+- **Review count wording** is now "120 Google reviews, rated 5.0" so `sync-reviews.py` keeps it current ("120 five-star Google
+  reviews" was invisible to it).
+- ⏰ **READ:** GSC pages report for the area pages and /plastering-sheffield from **~25 Jan 2027** (4 weeks of recrawl), and
+  again after the January 2027 core update finishes. Compare against the 19-26 Dec baseline (27 of 40 area pages had 0-1
+  impressions). Change nothing else on these pages meanwhile, except new real jobs.
+- ⬜ Open with Chris: the S17 EWI case study says S17 but its schema names Millhouses (S7), so it isn't linked from any area
+  page yet; scaffolding own team vs customer pays the scaffolder; mist coat ratio; whole-house plastering time; EWI semi
+  price (homepage £9,000-£14,000 vs EWI page £8,000-£12,000).
+
 ### 🧪 16 Dec 2026 — GBP services-removal test READ (services off 2 Dec ~21:55)
 Exports (Downloads, 16 Dec, both Page contains `utm_campaign=gbp`): `…2026-12-16.zip` = last 3 months daily;
 `…2026-12-16 (1).zip` = 3–14 Dec. Compared with `…2026-12-02 (1).zip` (same filter, 25 Nov–1 Dec).
