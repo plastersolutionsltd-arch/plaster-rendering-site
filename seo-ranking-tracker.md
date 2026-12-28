@@ -814,6 +814,8 @@ Acting on the 28 Dec audit above (generic area copy + one machine voice + unveri
 - ✅ /pricing, /sandygate-silicone-render-case-study, /s17-ewi-case-study rewritten plain, live ab871e9 (price data now matches
   the visible prices, plastering prices added to /pricing, case-study Service data no longer says "Case Study Template").
   Only /rendering-cost-sheffield is left. OPEN for Chris: one figure for a typical semi in render (three different ranges live).
+- ✅ /rendering-cost-sheffield rewritten, and full silicone set to £95/m² (Ecorend standard, other brands may differ) on 9 pages,
+  live 0a42eaf. Area pages' "typical semi from £5,000–£7,500" NOT changed yet (read window) — waiting on Chris.
 
 ### 🧪 16 Dec 2026 — GBP services-removal test READ (services off 2 Dec ~21:55)
 Exports (Downloads, 16 Dec, both Page contains `utm_campaign=gbp`): `…2026-12-16.zip` = last 3 months daily;
